@@ -25,6 +25,7 @@ Use case fonctionnel :
     Décrire un élément
     Relier des PAIR
 
+[[pix/DynamiserMillemont.png]]
 
 ## Story telling
 
