@@ -1,7 +1,7 @@
-## Dynamiser le chateau de Millemont
+## MIWA (Millemont Institute for Wisdom and Action)
 
 
-Se project se realise en qques projets
+Ce projet se réalise à travers plusieurs projets
 * "Organiser une rave party"
 * Visite Chateau
 * Cabaret
